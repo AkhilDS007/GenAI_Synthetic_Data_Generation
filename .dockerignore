@@ -1,0 +1,8 @@
+# To prevent Docker from copying unnecessary files (or overwriting your mounted outputs during the build)
+
+__pycache__/
+.git/
+.venv/
+data/
+output/
+models/

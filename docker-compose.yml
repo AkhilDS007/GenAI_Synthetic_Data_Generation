@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  synthetic-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sdv_clinical_pipeline
+    # Mount local directories so outputs persist on your machine
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+    # Run the phases in sequential order
+    command: >
+      sh -c "echo '--- Starting Phase 1: Data Generation ---' &&
+             python generate_dataset.py &&
+             echo '\n--- Starting Phases 2 & 3: Model Training & Generation ---' &&
+             python train_and_generate.py &&
+             echo '\n--- Starting Phases 4 & 5: QA & Privacy Audit ---' &&
+             python validate_quality.py"
