@@ -68,18 +68,18 @@ The final recommendation must clearly state whether the synthetic dataset is sui
                             │
                             ▼
               ┌──────────────────────────┐
-              │ Phase 1: Data Profiling   │
+              │ Phase 1: Data Profiling  │
               │                          │
               │ • Data Types             │
               │ • Distributions          │
               │ • Cardinality            │
-              │ • Missingness             │
+              │ • Missingness            │
               │ • Column Relationships   │
               └────────────┬─────────────┘
                            │
                            ▼
               ┌──────────────────────────┐
-              │ Column Treatment          │
+              │ Column Treatment         │
               │                          │
               │ • Identifier Handling    │
               │ • Categorical Fields     │
@@ -90,7 +90,7 @@ The final recommendation must clearly state whether the synthetic dataset is sui
                            │
                            ▼
               ┌──────────────────────────┐
-              │ Phase 2: SDV + CTGAN      │
+              │ Phase 2: SDV + CTGAN     │
               │                          │
               │ • Metadata Configuration │
               │ • Model Training         │
@@ -99,7 +99,7 @@ The final recommendation must clearly state whether the synthetic dataset is sui
                            │
                            ▼
               ┌──────────────────────────┐
-              │ Phase 3: Synthetic Data   │
+              │ Phase 3: Synthetic Data  │
               │                          │
               │ Generate 10,000+ Rows    │
               │ Enforce Business Rules   │
@@ -107,7 +107,7 @@ The final recommendation must clearly state whether the synthetic dataset is sui
                            │
                            ▼
               ┌──────────────────────────┐
-              │ Phase 4: QA & Utility     │
+              │ Phase 4: QA & Utility    │
               │                          │
               │ • Statistical Similarity │
               │ • Correlation            │
@@ -116,7 +116,7 @@ The final recommendation must clearly state whether the synthetic dataset is sui
                            │
                            ▼
               ┌──────────────────────────┐
-              │ Phase 5: Privacy          │
+              │ Phase 5: Privacy         │
               │                          │
               │ • Near-Duplicate Check   │
               │ • Re-identification Risk │
